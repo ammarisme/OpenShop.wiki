@@ -1,0 +1,1 @@
+An e-commerce website facilitating online shopping. Built from scratch. The speciality is customers are not only able to place orders but also can place quotations to sellers. This website comes readily integrated with Open SFA systems of sellers.
